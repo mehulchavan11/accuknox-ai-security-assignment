@@ -50,3 +50,17 @@ pip install -r requirements.txt
 python problem_statement_1/task1_books_api/books_to_sqlite.py
 python problem_statement_1/task2_student_scores/scores_visualization.py
 python problem_statement_1/task3_csv_to_sqlite/csv_to_sqlite.py
+```
+
+---
+
+## Sample Outputs
+
+### Task 1 — Live Books API to SQLite (Idempotent Run)
+![Task 1 Output](./problem_statement_1/task1_books_api/sample_output.png)
+
+### Task 2 — Student Test Scores vs. Class Average
+![Task 2 Bar Chart](./problem_statement_1/task2_student_scores/student_scores_chart.png)
+
+### Task 3 — Validated CSV Import to SQLite
+![Task 3 Output](./problem_statement_1/task3_csv_to_sqlite/sample_output.png)
